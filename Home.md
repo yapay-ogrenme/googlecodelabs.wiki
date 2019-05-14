@@ -1,1 +1,1 @@
-Welcome to the googlecodelabs wiki!
+"TPU'da Keras Nasıl Kullanılır?" serisine hoşgeldiniz.
