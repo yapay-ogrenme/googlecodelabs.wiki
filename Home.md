@@ -17,7 +17,7 @@ Derin öğrenme modellerini bir de TPU kullanarak eğitmek ister misiniz?! Biyol
 - **[1.6. Tebrikler!!!](https://github.com/yapay-ogrenme/googlecodelabs/wiki/1.6.-Tebrikler!!!)**
 
 ### 2. Bölüm
-- **[2.1. TPU Hızlı Veri Hattı: Genel Bakış](https://github.com/yapay-ogrenme/googlecodelabs/wiki/1.1.-TPU-H%C4%B1zl%C4%B1-Veri-Hatt%C4%B1:-Genel-Bak%C4%B1%C5%9F)**
+- **[2.1. Transfer Öğrenme: Genel Bakış](https://github.com/yapay-ogrenme/googlecodelabs/wiki/2.1.-Transfer-learning:-Overview)**
 - **[2.2. TPU Hızlı Veri Hattı: Hızlı Bir Başlangıç](https://github.com/yapay-ogrenme/googlecodelabs/wiki/1.2.-TPU-speed-data-pipelines:-Quick-Start)**
 
 ### 3. Bölüm
