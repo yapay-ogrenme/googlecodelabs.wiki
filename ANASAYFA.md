@@ -4,7 +4,7 @@
 ---
 
 Would you like to train deep learning models using a TPU?! 
-Thanks to **Martin Görner** for letting us publish the work presented within **GoogleCodeLabs** in Turkish!
+Thanks to **Martin Görner** for letting us publish the work in Turkish!
 
 Derin öğrenme modellerini bir de TPU kullanarak eğitmek ister misiniz?! Biyolojik beyinlerimizden daha hızlı işlem yapabildiğini söyleyen [Martin Görner](https://twitter.com/martin_gorner) tarafından, Google I/O 2019 Konferansında, **GoogleCodeLabs** altında sunulan çalışmayı Türkçe olarak yayınlamamıza izin verdiği için teşekkür ederiz! :sunglasses:
 
@@ -55,7 +55,7 @@ Derin öğrenme modellerini bir de TPU kullanarak eğitmek ister misiniz?! Biyol
 - **[4.3. [BİLGİ] Tensör İşleme Üniteleri (TPU'lar) nedir?](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.3.-%5BB%C4%B0LG%C4%B0%5D-Tens%C3%B6r-%C4%B0%C5%9Fleme-%C3%9Cniteleri-(TPU'lar)-nedir%3F)**
 - **[4.4. [BİLGİ] Yapay Sinir Ağı ile Sınıflandırma 101](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.4.-%5BB%C4%B0LG%C4%B0%5D-Yapay-Sinir-A%C4%9F%C4%B1-ile-S%C4%B1n%C4%B1fland%C4%B1rma-101)**
 - **[4.5. [BİLGİ] Evrişimli Sinir Ağları](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.5.-%5BB%C4%B0LG%C4%B0%5D-Evri%C5%9Fimli-Sinir-A%C4%9Flar%C4%B1)**
-- **[4.6. Squeezenet](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.6.-%5BYEN%C4%B0-B%C4%B0LG%C4%B0%5D-Modern-Evri%C5%9Fimli-Mimariler)**
+- **[4.6. [YENİ BİLGİ] Modern Evrişimli Mimariler](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.6.-%5BYEN%C4%B0-B%C4%B0LG%C4%B0%5D-Modern-Evri%C5%9Fimli-Mimariler)**
 - **[4.7. Squeezenet](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.7.-Squeezenet)**
 - **[4.8. Tebrikler!!!](https://github.com/yapay-ogrenme/googlecodelabs/wiki/4.8.-Tebrikler!!!)**
 
@@ -77,14 +77,14 @@ Derin öğrenme modellerini bir de TPU kullanarak eğitmek ister misiniz?! Biyol
 
 ![](https://github.com/yapay-ogrenme/googlecodelabs/blob/master/BAY.png)
 
-_Istanbul, Turkey_
+**_Istanbul, Turkey_**
 
 ---
 
 ![](https://codelabs.developers.google.com/codelabs/keras-flowers-data/img/1dd39cb813f337e2.jpeg) <img src="https://pbs.twimg.com/profile_images/1103339571977248768/FtFnqC38_400x400.png" align="right"  width="160">
 
-Yazar: Martin Görner
+**Yazar: Martin Görner**
 
-Twitter: [@martin_gorner](https://twitter.com/martin_gorner)
+**Twitter: [@martin_gorner](https://twitter.com/martin_gorner)**
 
 
